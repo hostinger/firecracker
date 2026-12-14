@@ -6,7 +6,7 @@ on:
 
 jobs:
   send_notification:
-    runs-on: ubuntu-latest
+    runs-on: github-public-c2-m8
     steps:
       - name: notify
         run: |
